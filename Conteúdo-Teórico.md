@@ -6,4 +6,6 @@ Uma expressão regular sozinha é apenas uma string.
 
 **\d\d\d** -> pesquisa um número com três dígitos seguidos.
 
+**\d\d\d\.** -> pesquisa um número com três dígitos seguidos, seguindo por um ponto. Exemplo: 334.
+
 **.** -> significa qualquer caracter.
