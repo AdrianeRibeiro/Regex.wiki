@@ -4,4 +4,6 @@ Uma expressão regular sozinha é apenas uma string.
 
 **\d** -> pesquisa dígito. 
 
-**\d\d\d** -> pesquisa um número com três dígitos seguidos
+**\d\d\d** -> pesquisa um número com três dígitos seguidos.
+
+**.** -> significa qualquer caracter.
