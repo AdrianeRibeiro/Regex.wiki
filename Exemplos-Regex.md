@@ -1,6 +1,8 @@
-**Regex CPF:**
+<br>
 
-João Fulano,123.456.789-00,21 de Maio de 1993,(21) 3079-9987,Rua do Ouvidor,50,20040-030,Rio de Janeiro
+**CPF com Formatação:**
+
+123.456.789-00
 
 `\d\d\d\.\d\d\d\.\d\d\d-\d\d -> ruim, usar quantifier`
 
@@ -8,7 +10,15 @@ João Fulano,123.456.789-00,21 de Maio de 1993,(21) 3079-9987,Rua do Ouvidor,50,
 
 <br>
 
-**Regex CNPJ:** 
+**CPF sem Formatação:**
+
+12345678900
+
+`\d{3}\.?\d{3}\.?\d{3}-?\d{2}`
+
+<br>
+
+**CNPJ:** 
 
 15.123.321/8883-22
 
@@ -16,7 +26,7 @@ João Fulano,123.456.789-00,21 de Maio de 1993,(21) 3079-9987,Rua do Ouvidor,50,
 
 <br>
 
-**Regex IP:**
+**IP:**
 
 126.1.112.34
 
