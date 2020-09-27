@@ -1,4 +1,4 @@
-`\b` **usada para encontrar o início e o fim de uma palavra (word boundary).**
+`\b` **é uma âncora que seleciona um word boundary, isso é o início ou fim da palavra**
 
 <br>
 
@@ -14,7 +14,7 @@ Seleciona: português pro**por**cional compor
 
 <br>
 
-`^` **verificar início**
+`^` **é uma âncora que seleciona o início da string alvo**
 
 Exemplo: 
 
@@ -24,7 +24,7 @@ Caused by: com.mysql.jdbc.exceptions.jdbc4.CommunicationsException: Communicatio
 
 <br>
 
-`$` **verificar fim**
+`$` **é uma âncora que seleciona o fim do alvo**
 
 Exemplo:
 
