@@ -8,6 +8,10 @@
 
 `\d{3}\.\d{3}\.\d{3}-\d{2}`
 
+Usando classe de caracter:
+
+`[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}`
+
 <br>
 
 **CPF sem Formatação:**
